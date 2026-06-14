@@ -1,3 +1,4 @@
+import os
 from datetime import datetime, timedelta
 from typing import Optional
 
@@ -11,8 +12,9 @@ from . import models
 from .database import get_db
 
 # cle utilisee pour signer les tokens JWT
-# (a changer si ce projet finit un jour en ligne pour de vrai)
-SECRET_KEY = "supersecretkey123"
+# en local : valeur par defaut ci-dessous
+# en production (Render) : variable d'environnement SECRET_KEY
+SECRET_KEY = os.getenv("SECRET_KEY", "supersecretkey123")
 ALGORITHM = "HS256"
 ACCESS_TOKEN_EXPIRE_MINUTES = 60 * 24 * 7  # le token reste valable 1 semaine
 
