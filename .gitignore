@@ -1,0 +1,16 @@
+# dossier temporaire : fonctionnalites mises de cote pour des commits ulterieurs
+_a_ajouter_plus_tard/
+
+# backend
+backend/.venv/
+backend/__pycache__/
+backend/app/__pycache__/
+backend/app/routers/__pycache__/
+backend/*.db
+backend/.env
+
+# frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
